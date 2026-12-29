@@ -128,7 +128,7 @@ Listed alphabetically. Inclusion is not an endorsement. Confirm current features
 | Rule | What it asks for | Read more |
 |---|---|---|
 | EU Cyber Resilience Act | A machine-readable SBOM covering at least top-level dependencies, from 11 December 2027 | [Annex I, Part II](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#anx_I) · [CRA SBOM guide](https://finitestate.io/blog/eu-cra-sbom-technical-documentation-guide) † |
-| FDA section 524B | An SBOM in premarket submissions for cyber devices | [FDA cybersecurity page](https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity) |
+| FDA section 524B | An SBOM in premarket submissions for cyber devices | [FDA cybersecurity page](https://www.fda.gov/medical-devices/medical-device-cybersecurity) |
 | BSI TR-03183-2 (Germany) | Detailed fields and depth beyond the CRA minimum | [BSI guideline](https://www.bsi.bund.de/dok/TR-03183-en) |
 
 ## Formats and guidance
