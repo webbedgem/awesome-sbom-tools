@@ -49,6 +49,7 @@ SBOM tools create, check, combine and monitor software bills of materials: machi
 - [CycloneDX for Python](https://github.com/CycloneDX/cyclonedx-python) - Builds CycloneDX SBOMs from Python environments and manifests.
 - [ScanCode Toolkit](https://github.com/aboutcode-org/scancode-toolkit) - Detects licenses, copyrights and packages by scanning code, including vendored code with no manifest.
 - [AIsbom](https://github.com/Lab700xOrg/aisbom) - Inspects machine learning model files for malware and license risk, with SBOM output.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Desktop app, CLI and editor extension that scans project lockfiles for vulnerable copies and exports a CycloneDX 1.6 inventory.
 - [Tern](https://github.com/tern-tools/tern) - Layer-by-layer container inspection with SBOM output. *(no commits in 2+ years)*
 
 ## SBOM tools for embedded systems and firmware
